@@ -1,4 +1,4 @@
-# EcoWise – Environmental Quiz
+# EcoWise-Environmental Quiz
 ## Project Overview
 EcoQuiz is an interactive educational quiz developed as part of the EcoWise group project for the Web Design and Development module at the National College of Ireland (NCI). This project focuses on **Sustainable Development Goal 12: Responsible Consumption and Production**, aiming to educate users about recycling, waste reduction, material reuse, and the principles of sustainability.
 ## Features
